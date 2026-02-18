@@ -16,3 +16,4 @@ vespa/application/security/*.pem
 /client.key
 /client.pem
 /ca.key
+.file_activity_report.json
